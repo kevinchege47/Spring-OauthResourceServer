@@ -1,0 +1,13 @@
+spring:
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          # Replace with your Authorization Server's JWKS URI
+          # Keycloak example:
+          jwk-set-uri: http://localhost:8080/realms/myrealm/protocol/openid-connect/certs
+          # Auth0 example:
+          # jwk-set-uri: https://YOUR_DOMAIN/.well-known/jwks.json
+
+server:
+  port: 8081
